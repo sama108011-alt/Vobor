@@ -1,0 +1,526 @@
+ /* start nav */
+.nav{
+    width: 100%;
+    height: 70px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 0px ;
+    position: fixed;
+    top: 0;
+    margin-top: 0px;
+    z-index: 1;
+
+}
+
+.logo{
+    color: white;
+    position: relative;
+    left: 30px;
+    top: -1px;
+    font-size: 25px;
+  
+}
+
+
+
+
+
+.nav ul li{
+    display: inline;
+    margin-left: 35px;
+    font-size: 18px;
+    color: white;
+    position: relative;
+    top:-1px ;
+    right: 150px;
+}
+
+.nav ul li:hover{
+    color: rgb(78, 253, 200);
+}
+
+
+
+.login{
+  text-decoration: none;
+  color: rgb(78, 253, 200);
+
+}
+
+.ho{
+  color:rgb(210, 253, 153) ;
+}
+
+
+
+body{
+  background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.home{
+  justify-content: center;
+height: 1500px;
+
+}
+
+
+
+.ti{
+  color: white;
+  text-align: center;
+  position: relative;
+  top: 200px;
+  font-size: 35px;
+}
+
+
+
+.start{
+  background-color: rgb(210, 255, 160);
+  padding: 15px;
+  border-radius: 25px;
+  text-decoration: none;
+color: black;
+font-size: 20px;
+transition: 1s;
+position: relative;
+top: 200px;
+left: 600px;
+text-align: center;
+}
+
+
+.start:hover{
+  border: 1px solid rgb(210, 255, 160);
+  border-radius: 30px;
+  background-color: black;
+  color: rgb(210, 255, 160);
+}
+
+.imgs{
+  display: flex;
+  
+  justify-content: center;
+align-items: center;
+position: relative;
+top: 500px;
+}
+
+.imgs img{
+  width: 30%;
+  height: auto;
+  padding: 5px;
+}
+
+
+.about{
+  background-color: rgb(210, 255, 160);
+  width: 100%;
+
+}
+
+.about img{
+  width: 25%;
+  height: auto;
+  position: relative;
+  left: 50px;
+  top: 50px;
+  z-index: 0;
+}
+
+
+.about h1{
+  font-size: 50px;
+  position: relative;
+  left: 50px;
+
+  
+}
+
+.about h4{
+ position: relative;
+ left: 500px;
+ bottom: 400px ;
+ font-size: 25px;
+}
+
+.about p{
+  position: relative;
+  left: 500px;
+  bottom: 400px;
+  font-size: 30px;
+}
+
+
+.discover{
+  background-color: black;
+  padding: 15px;
+  border-radius: 25px;
+  text-decoration: none;
+color:rgb(210, 255, 160) ;
+font-size: 20px;
+transition: 1s;
+position: relative;
+bottom: 350px;
+left: 600px;
+text-align: center;
+}
+
+
+.discover:hover{
+  border: 1px solid black;
+  border-radius: 30px;
+  background-color: rgb(210, 255, 160);
+  color: black;
+}
+
+
+.testimonials{
+  color: black;
+  background-color: white;
+  position: relative;
+  top: 0;
+  left: 20px;
+  font-size: 30px;
+  
+}
+
+
+.testimonials hr{
+  width: 90%;
+}
+
+.testimonials p{
+  position: relative;
+  left: 700px;
+  font-size: 20px;
+  bottom: 70px;
+}
+
+.testimonials h4{
+  position: relative;
+  left: 200px;
+
+}
+
+.testimonials h1{
+  position: relative;
+  left: 70px;
+}
+
+.testimonials h5{
+  position: relative;
+  left: 70px;
+}
+
+
+
+
+.FAQs{
+  background-color:  rgb(210, 255, 160);
+  height: 600px;
+  justify-content: space-between;
+}
+
+.FAQs h1{
+  padding: 20px;
+  font-size: 40px;
+  padding-top: 50px;
+}
+
+.FAQs h3{
+  font-size: 25px;
+  position: relative;
+  left: 450px;
+}
+
+.FAQs h5{
+font-size: 20px;
+position: relative;
+left: 450px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+      background-color: #121212; 
+    color: #ffffff; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center; 
+}
+
+
+.header {
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 3em;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+.header p {
+    font-size: 1.2em;
+    color: #bdbdbd;
+}
+
+.grid-container {
+    display: flex;
+    flex-wrap: wrap; 
+    width: 100%;
+    height: 600px; 
+}
+
+.box {
+    flex-basis: 50%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+    border: 3px solid #ffffffff; 
+    box-sizing: border-box; 
+    padding: 20px;
+    text-align: center;
+}
+
+.box h2 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    font-weight: normal;
+    color: #ffffffff;
+}
+
+.box p {
+    font-size: 1em;
+    margin: 5px 0;
+    color: white;
+
+}
+
+
+.contact {
+  background-color: white;
+  height: 900px;
+}
+
+
+.contact div{
+  position: relative;
+  left: 400px;
+  top: 150px;
+  ;
+}
+
+.txt{
+  outline: 0px;
+  border: 0px;
+  border-bottom: 1px solid;
+  width: 50%;
+  text-align: center;
+}
+
+.name1{
+  outline: 0px;
+  border: 0px;
+  border-bottom: 1px solid;
+  width: 20%;
+  text-align: center;
+  
+}
+
+.name2{
+  outline: 0px;
+  border: 0px;
+  border-bottom: 1px solid;
+  width: 20%;
+  text-align: center;
+  
+}
+
+.name1{
+  position: relative;
+  bottom: 55px;
+}
+
+.ln{
+  position: relative;
+  bottom: 55px;
+}
+  
+.contact div h1 {
+  font-size: 40px;
+  position: relative;
+  left: 150px;
+}
+
+.contact div p {
+  font-size: 30px;
+  position: relative;
+  left: 80px;
+}
+
+
+.contact a{
+  background-color: black;
+  padding: 15px;
+  border-radius: 25px;
+  text-decoration: none;
+color: rgb(210, 255, 160) ;
+font-size: 20px;
+transition: 1s;
+width: 100px;
+text-align: center;
+}
+
+
+.contact a:hover{
+  border: 1px solid black;
+  border-radius: 30px;
+  background-color: rgb(210, 255, 160);
+  color: black;
+}
+
+
+.foot{
+  background-color: black;
+  color: white;
+  height: 450px;
+}
+
+.foot h1{
+font-size: 50px;
+position: relative;
+top: 100px;
+left: 40px;
+}
+
+.foot hr{
+  width: 2px;
+  height: 450px;
+  color: white;
+}
+
+.foot p{
+  position: relative;
+  left: 750px;
+  bottom: 400px;
+  font-size: 20px;
+}
+
+.privacy{
+  position: relative;
+  left: 250px;
+  bottom: 140px;
+}
+
+.end{
+  position: relative;
+  top:  -250px;
+}
+
+
+.hr1{
+  width: 90%;
+  position: relative;
+  top: 250px;
+  z-index: 0;
+}
+
+
+.hr2{
+  width: 2px;
+  height: 600px;
+  z-index: 0;
+}
+
+
+.howit{
+      background-color: #000000; 
+    color: #ffffff; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+
+  height: 900px;
+}
+
+.howit h1{
+  font-size: 55px;
+}
+
+.howit h5{
+  font-size: 20px;
+}
+
+.howit h2{
+  font-size: 30px;
+}
+
+.howit p{
+  font-size: 20px;
+}
+
+
+.div1{
+  position: relative;
+  bottom: 590px;
+  right: 340px;
+  z-index: 0.5;
+}
+
+.div2{
+  position: relative;
+  bottom: 750px;
+  left: 340px;
+  z-index: 0.5;
+}
+
+
+.div3{
+  position: relative;
+  bottom: 650px;
+  right: 340px;
+  z-index: 0.5;
+}
+
+
+.div4{
+  position: relative;
+  bottom: 800px;
+  left: 340px;
+  z-index: 0.5;
+}
+
+
+ .ii{
+position: relative;
+bottom: 520px;
+left: 995px;
+}
+  
